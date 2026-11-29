@@ -1,78 +1,78 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "kind": "reel",
   "image": null,
-  "video": "posts/2026-11-28-3.mp4",
+  "video": "posts/2026-11-29-1.mp4",
   "post": null,
   "reel": {
     "style": "explainer",
-    "topic": "Myth: AI bots make your agency feel robotic and impersonal",
-    "audience": "travel and tour agencies",
-    "audience_label": "FOR TRAVEL AGENCIES",
-    "hook": "Losing leads to *slow response* times?",
-    "contrast": "Travelers demand *instant itinerary* updates now.",
+    "topic": "Automating School Enquiry Management",
+    "audience": "schools and academies",
+    "audience_label": "FOR SCHOOLS ACADEMIES",
+    "hook": "Drowning in *inbound* enquiry emails?",
+    "contrast": "Parents want *immediate* course details.",
     "steps": [
       {
-        "label": "Client sends enquiry"
+        "label": "Parent asks"
       },
       {
-        "label": "AI drafts itinerary"
+        "label": "AI responds"
       },
       {
-        "label": "You verify proposal"
+        "label": "Admin reviews"
       }
     ],
-    "ui_q": "I need a 5-day Bali trip for two.",
-    "ui_a": "I've curated a custom luxury itinerary for you. Please review these dates and let me know.",
+    "ui_q": "What are your term dates for September intake?",
+    "ui_a": "Our term starts September 2nd. I have attached the full brochure and calendar for you.",
     "diagram": {
-      "customer": "Traveler",
+      "customer": "Prospective Parent",
       "outputs": [
-        "CRM Database",
-        "Booking Calendar",
-        "Email Flow"
+        "School CRM",
+        "Email Inbox",
+        "Spreadsheet Tracker"
       ]
     },
     "captions": [
-      "AI is *not* impersonal",
-      "It creates *better* experiences",
-      "Scale your *travel* agency"
+      "Stop *manual* data entry.",
+      "Automate your *admissions* process.",
+      "Scale your *student* enrollment."
     ],
     "big": {
       "value": "24/7",
-      "label": "Client service never sleeps"
+      "label": "Always-on admissions support"
     },
     "compare": {
-      "before": "Copy-pasting trip details"
+      "before": "Answering same repetitive questions"
     },
     "cta": {
-      "stop": "Stop drafting manually today.",
-      "start": "Scale with automation."
+      "stop": "Stop wasting hours typing.",
+      "start": "Start automating enrollment."
     },
     "vo": [
-      "Are you losing leads to slow response times?",
-      "Travelers demand instant itinerary updates every time.",
-      "Meet Syed Automation.",
-      "Many think AI bots sound robotic and cold.",
-      "Actually, AI allows for faster, more personalized service.",
-      "Your clients get the custom answers they need.",
-      "Stop wasting hours on manual trip planning.",
-      "Scale your travel agency. DM the word AUTOMATE."
+      "Are you constantly drowning in simple parent enquiry emails?",
+      "Parents expect instant answers about your curriculum and dates.",
+      "Meet Syed Automation, your partner in school efficiency.",
+      "A parent asks about enrollment via your website.",
+      "The AI instantly replies with dates and brochures.",
+      "Your system updates your CRM and email lists automatically.",
+      "Forget manually tracking every single potential student inquiry.",
+      "Stop wasting time, DM the word AUTOMATE."
     ],
-    "insight_note": "This video addresses the fear that AI is 'cold' by demonstrating how it actually enables deeper personalization for high-touch travel clients.",
-    "caption": "Stop letting slow replies ruin your travel agency's reputation. The biggest myth in the industry is that AI bots kill the human touch—in reality, they give you more time to focus on high-value client relationships. By automating the itinerary drafting process, you ensure every lead gets a professional proposal instantly. Pro tip: Use dynamic variables in your bot to pull client names and preferences for a personal feel. Save this post for your next meeting and send it to a fellow travel business owner who is overwhelmed. DM \"AUTOMATE\" for a free 15-min call.\n\n#aiautomation #businessautomation #nocode #travelagencygrowth #touroperator #travelbusiness #tourismmarketing #aifortravel #chatbotmarketing #syedautomation",
+    "insight_note": "Schools struggle with high volume enquiries during peak seasons and need efficient systems to manage prospective student leads.",
+    "caption": "Tired of answering the same school questions? Admissions teams spend hours typing the same replies to prospective parents every single day. Stop the manual work and let AI handle your intake enquiries instantly. Pro-tip: Create a shared FAQ document today to prepare your training data for an automated bot. Save this post for your next management meeting and send it to a fellow school owner who needs to reclaim their time. DM 'AUTOMATE' for a free 15-min call to discuss your school setup.\n\n#aiautomation #nocode #smallbusiness #schoolmanagement #academies #edtech #admissions #businessautomation #customai #syedautomation",
     "design": [
-      1,
+      0,
+      2,
       1,
       0,
-      1,
-      1
+      0
     ],
-    "design_shift": 1
+    "design_shift": 2
   },
-  "audience": "travel and tour agencies",
+  "audience": "schools and academies",
   "voice": "kokoro",
   "video_error": null,
-  "analysis": "#businessautomation: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)\n#chatbot: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)\n#nocode: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)",
+  "analysis": "#smallbusiness: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)\n#aiautomation: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)\n#nocode: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)",
   "analysis_ok": false,
-  "yesterday": "Image: likes 0, comments 0"
+  "yesterday": "Reel: likes 0, comments 0"
 }
