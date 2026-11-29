@@ -1,35 +1,78 @@
 {
   "date": "2026-11-29",
-  "kind": "image",
-  "image": "posts/2026-11-29-2.jpg",
-  "video": null,
-  "post": {
-    "topic": "Streamline Order Processing for Wholesalers",
-    "kind": "problem",
-    "headline": "*Stop* Lost Sales with AI Order Bots",
-    "subline": "Automate confirmations, inventory checks, and follow‑ups to cut delays and boost revenue",
-    "visual": "none",
-    "caption": "🚀 *Stop* losing sales to slow order processing! \n⏳ Manual entry and missed confirmations cost wholesalers time and money. \n🤖 Deploy an AI bot that instantly verifies stock, sends order confirmations on WhatsApp, and updates your ERP. \n💡 Today, set up a simple WhatsApp template that auto‑replies with stock levels when a buyer asks. \nSave this post and share it with a fellow manufacturer who needs faster orders. \nDM \"AUTOMATE\" for a free 15‑min call",
-    "hashtags": [
-      "aiautomation",
-      "automation",
-      "ai",
-      "wholesalers",
-      "manufacturers",
-      "smallbusiness",
-      "orderprocessing",
-      "inventory",
-      "productivity",
-      "syedautomation"
+  "kind": "reel",
+  "image": null,
+  "video": "posts/2026-11-29-3.mp4",
+  "post": null,
+  "reel": {
+    "style": "explainer",
+    "topic": "How to automate real estate lead qualification and viewing bookings",
+    "audience": "real estate agents",
+    "audience_label": "FOR REALTORS",
+    "hook": "You miss *property leads* during showings.",
+    "contrast": "But buyers expect *instant viewing* slots.",
+    "steps": [
+      {
+        "label": "Buyer asks"
+      },
+      {
+        "label": "AI qualifies"
+      },
+      {
+        "label": "Agent approves"
+      }
     ],
-    "insight_note": "Wholesalers face urgent pressure to reduce order delays, making a practical AI bot solution highly relevant today.",
-    "post_type": "problem_fix"
+    "ui_q": "Can I view the Oak Street home this Saturday?",
+    "ui_a": "Yes, Saturday at 2 PM is open. Shall I book your viewing slot?",
+    "diagram": {
+      "customer": "Buyer",
+      "outputs": [
+        "Calendar",
+        "CRM",
+        "WhatsApp"
+      ]
+    },
+    "captions": [
+      "Qualify *leads* instantly.",
+      "Sync *every* showing.",
+      "Close *more* listings."
+    ],
+    "big": {
+      "value": "24/7",
+      "label": "Instant viewing bookings, zero delays"
+    },
+    "compare": {
+      "before": "Manual texting and scheduling"
+    },
+    "cta": {
+      "stop": "Stop losing hot property leads.",
+      "start": "Automate your listings."
+    },
+    "vo": [
+      "You miss hot property leads while hosting open houses.",
+      "But buyers expect instant replies and immediate showing confirmations.",
+      "Meet Syed Automation, built for busy real estate agents.",
+      "A buyer sends an inquiry, AI qualifies them, and you approve.",
+      "It instantly updates your CRM, Google Calendar, and WhatsApp follow-ups.",
+      "Your real estate business books viewings even while you sleep.",
+      "Stop doing manual scheduling texts and focus on closing deals.",
+      "Ready to scale your listings? DM the word AUTOMATE"
+    ],
+    "insight_note": "Real estate agents lose high-intent weekend leads to faster-responding competitors when they are busy hosting showings.",
+    "caption": "Stop letting qualified real estate leads go cold over the weekend.\n\nWhen buyers reach out during showings, manual follow-ups cost you deals.\nAI automation answers buyer questions, pre-qualifies their budget, and schedules viewings automatically.\n\nActionable tip you can use today: Set up an auto-responder on your Google Business Profile and Instagram with a direct link to your live calendar booking page so weekend leads can self-schedule immediately.\n\nSave this post for later and send it to a real estate agent who needs this.\n\nDM \"AUTOMATE\" for a free 15-min call\n\n#aiautomation #businessautomation #chatbots #realestateautomation #realtorlife #realestatemarketing #proptech #leadqualification #appointmentbooking #syedautomation",
+    "design": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "design_shift": 0
   },
-  "reel": null,
-  "audience": "wholesalers and small manufacturers",
-  "voice": "n/a",
+  "audience": "real estate agents",
+  "voice": "kokoro",
   "video_error": null,
-  "analysis": "#businessautomation: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)\n#aiautomation: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)\n#chatbot: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)",
+  "analysis": "#aiautomation: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)\n#businessautomation: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)\n#chatbot: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)",
   "analysis_ok": false,
-  "yesterday": "Reel: likes 0, comments 0"
+  "yesterday": "Image: likes 0, comments 0"
 }
