@@ -1,78 +1,35 @@
 {
   "date": "2026-11-30",
-  "kind": "reel",
-  "image": null,
-  "video": "posts/2026-11-30-1.mp4",
-  "post": null,
-  "reel": {
-    "style": "explainer",
-    "topic": "Myth vs Fact: AI bots can't handle personalized client interactions",
-    "audience": "salons, spas and gyms",
-    "audience_label": "FOR SALONS",
-    "hook": "Clients leave *no‑show* appointments.",
-    "contrast": "But they expect *instant, personal* replies.",
-    "steps": [
-      {
-        "label": "Client asks"
-      },
-      {
-        "label": "Bot replies"
-      },
-      {
-        "label": "Owner approves"
-      }
+  "kind": "image",
+  "image": "posts/2026-11-30-2.jpg",
+  "video": null,
+  "post": {
+    "topic": "Automated Client Onboarding for Digital Agencies",
+    "kind": "problem",
+    "headline": "Manual client onboarding is *draining profit*.",
+    "subline": "Automate intake forms, asset collection, and channel creation to launch client campaigns days faster.",
+    "visual": "checklist",
+    "caption": "Closing a new marketing client feels great until manual onboarding begins.\n\nChasing access to Meta Ads Manager, brand assets, and intake questionnaires usually takes days of back-and-forth emails.\n\nYour team loses billable hours on repetitive administrative setup instead of delivering high-ROI strategy.\n\nWith automated client onboarding, a single form submission instantly builds client Drive folders, sets up Slack channels, sends access requests, and assigns team tasks.\n\nQuick tip: Connect your intake form to Google Drive via Make to automatically create standardized folder structures the second a client signs.\n\nSave this post and send it to a business owner who needs it.\n\nDM \"AUTOMATE\" for a free 15-min call",
+    "hashtags": [
+      "aiautomation",
+      "businessautomation",
+      "workflowautomation",
+      "agencyowner",
+      "digitalagency",
+      "marketingagency",
+      "agencylife",
+      "clientonboarding",
+      "agencygrowth",
+      "syedautomation"
     ],
-    "ui_q": "Can I book a haircut for Friday?",
-    "ui_a": "Sure! I've reserved 2 pm Friday. Let me know if you need anything else.",
-    "diagram": {
-      "customer": "Client",
-      "outputs": [
-        "Booking Calendar",
-        "CRM",
-        "Email"
-      ]
-    },
-    "captions": [
-      "*No‑show* costs you",
-      "*Instant* replies win",
-      "*Always* on support"
-    ],
-    "big": {
-      "value": "24/7",
-      "label": "Your front desk never sleeps"
-    },
-    "compare": {
-      "before": "Manual phone booking"
-    },
-    "cta": {
-      "stop": "Stop missing bookings.",
-      "start": "Start automating."
-    },
-    "vo": [
-      "Ever lose clients because you miss their messages?",
-      "They think AI bots are cold and generic.",
-      "Meet Syed Automation.",
-      "Your client texts, the bot schedules instantly.",
-      "The bot updates your calendar, CRM, and sends confirmation email.",
-      "All running 24/7 without any extra staff.",
-      "From chaotic calls to smooth bookings, watch the change.",
-      "DM the word AUTOMATE."
-    ],
-    "insight_note": "Owners are still wary of AI’s personal touch, making myth‑busting content highly relevant now.",
-    "caption": "Missing messages means lost revenue for salons, spas, and gyms. The myth that AI bots are impersonal stops you from using instant, personalized replies. Today, set up a simple auto‑reply that confirms bookings and adds them to your calendar – you can do it in minutes. Save this reel and share it with any owner who still handles bookings manually. DM \"AUTOMATE\" for a free 15‑min call.\n\n#aiautomation #automation #salons #spas #gyms #mythbusting #aibots #productivity #smallbusiness #syedautomation",
-    "design": [
-      0,
-      1,
-      1,
-      1,
-      1
-    ],
-    "design_shift": 1
+    "insight_note": "Digital marketing agencies suffer severe margin leaks during manual client onboarding, making automated intake workflows a high-ROI conversion topic for agency owners.",
+    "post_type": "problem_fix"
   },
-  "audience": "salons, spas and gyms",
-  "voice": "kokoro",
+  "reel": null,
+  "audience": "digital marketing agencies",
+  "voice": "n/a",
   "video_error": null,
-  "analysis": "#nocode: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)\n#chatbot: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)\n#aiautomation: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)",
+  "analysis": "#aiautomation: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)\n#businessautomation: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)\n#chatbot: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)",
   "analysis_ok": false,
   "yesterday": "Reel: likes 0, comments 0"
 }
