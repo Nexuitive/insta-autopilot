@@ -1,35 +1,78 @@
 {
   "date": "2026-11-30",
-  "kind": "image",
-  "image": "posts/2026-11-30-2.jpg",
-  "video": null,
-  "post": {
-    "topic": "Automated Client Onboarding for Digital Agencies",
-    "kind": "problem",
-    "headline": "Manual client onboarding is *draining profit*.",
-    "subline": "Automate intake forms, asset collection, and channel creation to launch client campaigns days faster.",
-    "visual": "checklist",
-    "caption": "Closing a new marketing client feels great until manual onboarding begins.\n\nChasing access to Meta Ads Manager, brand assets, and intake questionnaires usually takes days of back-and-forth emails.\n\nYour team loses billable hours on repetitive administrative setup instead of delivering high-ROI strategy.\n\nWith automated client onboarding, a single form submission instantly builds client Drive folders, sets up Slack channels, sends access requests, and assigns team tasks.\n\nQuick tip: Connect your intake form to Google Drive via Make to automatically create standardized folder structures the second a client signs.\n\nSave this post and send it to a business owner who needs it.\n\nDM \"AUTOMATE\" for a free 15-min call",
-    "hashtags": [
-      "aiautomation",
-      "businessautomation",
-      "workflowautomation",
-      "agencyowner",
-      "digitalagency",
-      "marketingagency",
-      "agencylife",
-      "clientonboarding",
-      "agencygrowth",
-      "syedautomation"
+  "kind": "reel",
+  "image": null,
+  "video": "posts/2026-11-30-3.mp4",
+  "post": null,
+  "reel": {
+    "style": "explainer",
+    "topic": "Automating client intake for freelancers",
+    "audience": "freelancers and consultants",
+    "audience_label": "FOR FREELANCERS",
+    "hook": "Clients send *late-night* project requests.",
+    "contrast": "But you should reply *instantly*.",
+    "steps": [
+      {
+        "label": "Client messages"
+      },
+      {
+        "label": "AI replies"
+      },
+      {
+        "label": "You approve"
+      }
     ],
-    "insight_note": "Digital marketing agencies suffer severe margin leaks during manual client onboarding, making automated intake workflows a high-ROI conversion topic for agency owners.",
-    "post_type": "problem_fix"
+    "ui_q": "Can you start the logo design today?",
+    "ui_a": "Sure! I’ve scheduled a kickoff call for tomorrow. I’ll also send a brief questionnaire.",
+    "diagram": {
+      "customer": "Client",
+      "outputs": [
+        "Calendar",
+        "Trello",
+        "Invoice"
+      ]
+    },
+    "captions": [
+      "Stop missing *late* inquiries.",
+      "AI handles first *contact.*",
+      "You keep the *personal* touch."
+    ],
+    "big": {
+      "value": "24/7",
+      "label": "Always‑on client inbox"
+    },
+    "compare": {
+      "before": "manual email sorting"
+    },
+    "cta": {
+      "stop": "Stop juggling inboxes.",
+      "start": "Start automating."
+    },
+    "vo": [
+      "Clients message you at odd hours, leaving you stressed.",
+      "They expect a quick reply, but you’re buried in work.",
+      "Meet Syed Automation.",
+      "Our AI reads the message and drafts a perfect reply.",
+      "It suggests a meeting time and adds it to your calendar.",
+      "You review, approve, and send with one click.",
+      "All data syncs to Trello and your invoicing system automatically.",
+      "DM the word AUTOMATE."
+    ],
+    "insight_note": "Freelancers lose gigs because they can’t reply fast enough.",
+    "caption": "Late‑night client requests dragging you down? Automate the intake with an AI bot that replies instantly, books a call, and logs the project. Quick tip: set up a simple auto‑reply template in your email today. Save this Reel and share it with a freelancer who needs it. DM \"AUTOMATE\" for a free 15‑min call.\n\n#aiautomation #nocode #automation #freelancers #consultants #productivity #clientintake #workflow #smallbiz #syedautomation",
+    "design": [
+      1,
+      2,
+      0,
+      1,
+      0
+    ],
+    "design_shift": 2
   },
-  "reel": null,
-  "audience": "digital marketing agencies",
-  "voice": "n/a",
+  "audience": "freelancers and consultants",
+  "voice": "kokoro",
   "video_error": null,
-  "analysis": "#aiautomation: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)\n#businessautomation: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)\n#chatbot: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)",
+  "analysis": "#chatbot: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)\n#businessautomation: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)\n#nocode: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)",
   "analysis_ok": false,
-  "yesterday": "Reel: likes 0, comments 0"
+  "yesterday": "Image: likes 0, comments 0"
 }
