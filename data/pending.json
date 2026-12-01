@@ -1,78 +1,35 @@
 {
   "date": "2026-12-01",
-  "kind": "reel",
-  "image": null,
-  "video": "posts/2026-12-01-1.mp4",
-  "post": null,
-  "reel": {
-    "style": "explainer",
-    "topic": "How to Automate E-Commerce Order Tracking and Support",
-    "audience": "online stores and e-commerce sellers",
-    "audience_label": "FOR ONLINE STORES",
-    "hook": "Where is my *order* messages keep coming.",
-    "contrast": "Manual lookup *wastes* your whole day.",
-    "steps": [
-      {
-        "label": "Customer asks"
-      },
-      {
-        "label": "AI checks Shopify"
-      },
-      {
-        "label": "Tracking sent"
-      }
+  "kind": "image",
+  "image": "posts/2026-12-01-2.jpg",
+  "video": null,
+  "post": {
+    "topic": "Eliminate manual client intake errors",
+    "kind": "problem",
+    "headline": "*Stop* Losing Billable Hours to Intake Mistakes",
+    "subline": "Automate client data capture and task assignment in seconds",
+    "visual": "dashboard",
+    "caption": "🔴 Are you still entering client details by hand? Every typo or missed field costs you time and billable hours. \n🔧 Fix it with an AI‑powered intake bot that extracts information from emails and PDFs, validates it, and creates a client file in your practice management system instantly. \n💡 Today: Set up a simple Zap that routes new email attachments to a parsing AI and pushes the data to your CRM. \n📌 Save this post and share it with a partner who still does manual entry. \nDM \"AUTOMATE\" for a free 15‑min call",
+    "hashtags": [
+      "aiautomation",
+      "lawfirm",
+      "accountingfirm",
+      "legaltech",
+      "accountingsoftware",
+      "clientintake",
+      "workflowautomation",
+      "productivitytips",
+      "syedautomation",
+      "smallbiz"
     ],
-    "ui_q": "Hi! Can I get an update on order #1042?",
-    "ui_a": "Your package shipped today! Here is your tracking link.",
-    "diagram": {
-      "customer": "Buyer",
-      "outputs": [
-        "Shopify",
-        "Shipping Carrier",
-        "Customer CRM"
-      ]
-    },
-    "captions": [
-      "{'line': 'Stop checking *tracking* manually.'}",
-      "{'line': 'Connect AI to *Shopify*.'}",
-      "{'line': 'Instant *answers* every time.'}"
-    ],
-    "big": {
-      "value": "24/7",
-      "label": "Instant support for every store customer"
-    },
-    "compare": {
-      "before": "Manual order status lookups"
-    },
-    "cta": {
-      "stop": "Stop manual order lookups today.",
-      "start": "Automate support now."
-    },
-    "vo": [
-      "Where is my order messages flood your customer inbox every single day.",
-      "Looking up tracking numbers manually wastes hours of your valuable time.",
-      "Meet Syed Automation for e-commerce.",
-      "Here is how to automate post-purchase support in three simple steps.",
-      "First, a customer asks for an order update in chat.",
-      "Next, AI connects to Shopify and retrieves live shipping tracking.",
-      "Your buyer gets an instant reply without you touching a button.",
-      "To scale your e-commerce support seamlessly, DM the word AUTOMATE."
-    ],
-    "insight_note": "Targeting e-commerce store owners with a practical how-to guide addresses the universal burden of manual order tracking support without repeating past Reel topics.",
-    "caption": "Stop spending hours answering basic order tracking inquiries manually.\n\nE-commerce buyers expect instant updates on their shipments.\nDelayed answers lead to bad reviews and lost repeat sales.\nAI automation fixes this by fetching order data in real time.\n\nQuick tip you can use today:\nCreate a detailed FAQ page and link it directly in order confirmation emails to answer shipping timelines automatically.\n\nSave this post for later and send it to a business owner who needs to automate their store.\n\nDM \"AUTOMATE\" for a free 15-min call.\n\n#aiautomation #ecommerce #artificialintelligence #ecommercetips #shopifyautomation #ordertracking #onlinebusiness #customaibot #customertech #syedautomation",
-    "design": [
-      0,
-      0,
-      1,
-      0,
-      0
-    ],
-    "design_shift": 0
+    "insight_note": "Law and accounting firms are facing pressure to reduce administrative overhead while maintaining accuracy.",
+    "post_type": "problem_fix"
   },
-  "audience": "online stores and e-commerce sellers",
-  "voice": "kokoro",
+  "reel": null,
+  "audience": "law and accounting firms",
+  "voice": "n/a",
   "video_error": null,
-  "analysis": "#chatbot: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)\n#smallbusiness: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)\n#aiautomation: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)",
+  "analysis": "#smallbusiness: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)\n#businessautomation: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)\n#nocode: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)",
   "analysis_ok": false,
   "yesterday": "Reel: likes 0, comments 0"
 }
