@@ -1,78 +1,78 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "kind": "reel",
   "image": null,
-  "video": "posts/2026-11-30-3.mp4",
+  "video": "posts/2026-12-01-1.mp4",
   "post": null,
   "reel": {
     "style": "explainer",
-    "topic": "Automating client intake for freelancers",
-    "audience": "freelancers and consultants",
-    "audience_label": "FOR FREELANCERS",
-    "hook": "Clients send *late-night* project requests.",
-    "contrast": "But you should reply *instantly*.",
+    "topic": "How to Automate E-Commerce Order Tracking and Support",
+    "audience": "online stores and e-commerce sellers",
+    "audience_label": "FOR ONLINE STORES",
+    "hook": "Where is my *order* messages keep coming.",
+    "contrast": "Manual lookup *wastes* your whole day.",
     "steps": [
       {
-        "label": "Client messages"
+        "label": "Customer asks"
       },
       {
-        "label": "AI replies"
+        "label": "AI checks Shopify"
       },
       {
-        "label": "You approve"
+        "label": "Tracking sent"
       }
     ],
-    "ui_q": "Can you start the logo design today?",
-    "ui_a": "Sure! I’ve scheduled a kickoff call for tomorrow. I’ll also send a brief questionnaire.",
+    "ui_q": "Hi! Can I get an update on order #1042?",
+    "ui_a": "Your package shipped today! Here is your tracking link.",
     "diagram": {
-      "customer": "Client",
+      "customer": "Buyer",
       "outputs": [
-        "Calendar",
-        "Trello",
-        "Invoice"
+        "Shopify",
+        "Shipping Carrier",
+        "Customer CRM"
       ]
     },
     "captions": [
-      "Stop missing *late* inquiries.",
-      "AI handles first *contact.*",
-      "You keep the *personal* touch."
+      "{'line': 'Stop checking *tracking* manually.'}",
+      "{'line': 'Connect AI to *Shopify*.'}",
+      "{'line': 'Instant *answers* every time.'}"
     ],
     "big": {
       "value": "24/7",
-      "label": "Always‑on client inbox"
+      "label": "Instant support for every store customer"
     },
     "compare": {
-      "before": "manual email sorting"
+      "before": "Manual order status lookups"
     },
     "cta": {
-      "stop": "Stop juggling inboxes.",
-      "start": "Start automating."
+      "stop": "Stop manual order lookups today.",
+      "start": "Automate support now."
     },
     "vo": [
-      "Clients message you at odd hours, leaving you stressed.",
-      "They expect a quick reply, but you’re buried in work.",
-      "Meet Syed Automation.",
-      "Our AI reads the message and drafts a perfect reply.",
-      "It suggests a meeting time and adds it to your calendar.",
-      "You review, approve, and send with one click.",
-      "All data syncs to Trello and your invoicing system automatically.",
-      "DM the word AUTOMATE."
+      "Where is my order messages flood your customer inbox every single day.",
+      "Looking up tracking numbers manually wastes hours of your valuable time.",
+      "Meet Syed Automation for e-commerce.",
+      "Here is how to automate post-purchase support in three simple steps.",
+      "First, a customer asks for an order update in chat.",
+      "Next, AI connects to Shopify and retrieves live shipping tracking.",
+      "Your buyer gets an instant reply without you touching a button.",
+      "To scale your e-commerce support seamlessly, DM the word AUTOMATE."
     ],
-    "insight_note": "Freelancers lose gigs because they can’t reply fast enough.",
-    "caption": "Late‑night client requests dragging you down? Automate the intake with an AI bot that replies instantly, books a call, and logs the project. Quick tip: set up a simple auto‑reply template in your email today. Save this Reel and share it with a freelancer who needs it. DM \"AUTOMATE\" for a free 15‑min call.\n\n#aiautomation #nocode #automation #freelancers #consultants #productivity #clientintake #workflow #smallbiz #syedautomation",
+    "insight_note": "Targeting e-commerce store owners with a practical how-to guide addresses the universal burden of manual order tracking support without repeating past Reel topics.",
+    "caption": "Stop spending hours answering basic order tracking inquiries manually.\n\nE-commerce buyers expect instant updates on their shipments.\nDelayed answers lead to bad reviews and lost repeat sales.\nAI automation fixes this by fetching order data in real time.\n\nQuick tip you can use today:\nCreate a detailed FAQ page and link it directly in order confirmation emails to answer shipping timelines automatically.\n\nSave this post for later and send it to a business owner who needs to automate their store.\n\nDM \"AUTOMATE\" for a free 15-min call.\n\n#aiautomation #ecommerce #artificialintelligence #ecommercetips #shopifyautomation #ordertracking #onlinebusiness #customaibot #customertech #syedautomation",
     "design": [
-      1,
-      2,
+      0,
       0,
       1,
+      0,
       0
     ],
-    "design_shift": 2
+    "design_shift": 0
   },
-  "audience": "freelancers and consultants",
+  "audience": "online stores and e-commerce sellers",
   "voice": "kokoro",
   "video_error": null,
-  "analysis": "#chatbot: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)\n#businessautomation: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)\n#nocode: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)",
+  "analysis": "#chatbot: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)\n#smallbusiness: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)\n#aiautomation: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)",
   "analysis_ok": false,
-  "yesterday": "Image: likes 0, comments 0"
+  "yesterday": "Reel: likes 0, comments 0"
 }
