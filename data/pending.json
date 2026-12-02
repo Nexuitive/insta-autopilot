@@ -1,78 +1,35 @@
 {
   "date": "2026-12-02",
-  "kind": "reel",
-  "image": null,
-  "video": "posts/2026-12-02-1.mp4",
-  "post": null,
-  "reel": {
-    "style": "explainer",
-    "topic": "AI intake automation for law & accounting firms",
-    "audience": "law and accounting firms",
-    "audience_label": "FOR LAW &",
-    "hook": "Clients send *late‑night* inquiries, you scramble.",
-    "contrast": "But they expect *instant, accurate* replies.",
-    "steps": [
-      {
-        "label": "Client asks"
-      },
-      {
-        "label": "AI replies"
-      },
-      {
-        "label": "You approve"
-      }
+  "kind": "image",
+  "image": "posts/2026-12-02-2.jpg",
+  "video": null,
+  "post": {
+    "topic": "Coaching Enquiry Follow‑up Automation",
+    "kind": "problem",
+    "headline": "Stop *Lost* Leads in Coaching Sessions",
+    "subline": "Automate WhatsApp follow‑ups and booking confirmations to keep prospects engaged instantly",
+    "visual": "phone_chat",
+    "caption": "💡 Coaches, are you watching potential clients slip away after their first inquiry?\n❌ Manual follow‑ups cost you time and cause missed bookings.\n✅ Set up an AI bot to send personalized WhatsApp messages, schedule trial sessions, and deliver reminder texts automatically.\n🔧 Today: Use a simple webhook to connect your inquiry form to WhatsApp and schedule a 15‑minute intro call instantly.\n🔖 Save this post and share it with a fellow trainer who needs consistent leads.\nDM \"AUTOMATE\" for a free 15‑min call",
+    "hashtags": [
+      "aiautomation",
+      "smallbusiness",
+      "nocode",
+      "coaching",
+      "trainers",
+      "onlinecourses",
+      "leadfollowup",
+      "whatsappautomation",
+      "productivity",
+      "syedautomation"
     ],
-    "ui_q": "Need a consultation tomorrow morning?",
-    "ui_a": "Sure! I've booked 10 am for you. Details sent to your email.",
-    "diagram": {
-      "customer": "Client",
-      "outputs": [
-        "Calendar",
-        "CRM",
-        "Email"
-      ]
-    },
-    "captions": [
-      "*Late‑night* messages overwhelm",
-      "AI handles *instant* intake",
-      "*Always‑on* client service"
-    ],
-    "big": {
-      "value": "24/7",
-      "label": "Your firm never sleeps"
-    },
-    "compare": {
-      "before": "Manual inbox triage"
-    },
-    "cta": {
-      "stop": "Stop missing midnight leads.",
-      "start": "Automate now."
-    },
-    "vo": [
-      "Ever get a flood of client emails at midnight?",
-      "You waste hours sorting, replying, and scheduling.",
-      "Meet Syed Automation.",
-      "Our AI reads the inquiry, proposes a slot, and drafts a reply.",
-      "You glance, approve, and the calendar updates automatically.",
-      "The same message also logs to your CRM and emails the client.",
-      "Now your firm is always on, handling leads 24/7.",
-      "DM the word AUTOMATE"
-    ],
-    "insight_note": "Law and accounting firms lose business when they can't respond to after‑hours client messages.",
-    "caption": "Late‑night client inquiries are draining your time. Let AI handle the intake, book appointments, and update your CRM instantly. Quick tip: set up email filters to forward new client messages to a single inbox for automation. Save this Reel and share it with a partner who needs it. DM \"AUTOMATE\" for a free 15‑min call.\n\n#aiautomation #lawfirms #accountingfirms #legaltech #fintech #automationtips #clientintake #productivity #smallbusiness #syedautomation",
-    "design": [
-      1,
-      1,
-      0,
-      0,
-      1
-    ],
-    "design_shift": 1
+    "insight_note": "Coaches are losing revenue from slow follow‑ups, making automation a high‑impact quick win today.",
+    "post_type": "problem_fix"
   },
-  "audience": "law and accounting firms",
-  "voice": "kokoro",
+  "reel": null,
+  "audience": "coaching and training institutes",
+  "voice": "n/a",
   "video_error": null,
-  "analysis": "#smallbusiness: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)\n#chatbot: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)\n#businessautomation: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)",
+  "analysis": "#aiautomation: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)\n#smallbusiness: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)\n#nocode: could not read (400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/ig_hasht)",
   "analysis_ok": false,
   "yesterday": "Reel: likes 0, comments 0"
 }
