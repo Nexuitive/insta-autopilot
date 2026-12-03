@@ -11,4 +11,7 @@
   "competitors": [],
   "hashtags_to_watch": ["aiautomation", "chatbot", "businessautomation", "nocode", "smallbusiness"],
   "post_types": ["problem_fix", "quick_tip", "myth_vs_fact", "before_after", "mini_case_idea"]
+  "video_style": "showreel",
+  "showreel_fps": 30,
+  "showreel_sub": 3 
 }
