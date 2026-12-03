@@ -291,6 +291,9 @@ def build_video_html(reel, cfg, esc):
 
 def render_video(reel, cfg, style, out_mp4, fps=24, seconds=None):
     """Animated Reel. Frames come from seeking CSS animations; ffmpeg encodes them. style 'kinetic' or 'story'."""
+    if reel.get("style") == "showreel":
+        import showreel
+        return showreel.render_showreel(reel, cfg, out_mp4)
     if reel.get("style") == "explainer":
         import explainer
         return explainer.render_explainer(reel, cfg, out_mp4)

@@ -250,3 +250,71 @@ def make_explainer(cfg, trends, history, audience, image_post=None):
         except Exception as e:
             last = e
     raise RuntimeError(f"Could not generate a valid explainer script: {last}")
+
+
+# ============================================================================================================
+# STYLE "showreel": motion-graphics reel (hook -> 3 illustrated moments -> recap -> real logo) - see showreel.py
+# ============================================================================================================
+SYSTEM_S = """You write the TEXT for a 34-second vertical motion-graphics showreel for "@@NAME@@" (@@HANDLE@@), a business that builds @@NICHE@@.
+The picture is drawn by fixed templates; you only fill in short texts. Output ONE JSON object and nothing else (no markdown).
+
+Audience today: ONE kind of business owner (given in the user message). Make every text speak to that audience: their customers, their daily pain, their words.
+Brand voice: confident, warm, energetic, simple English. Short sentences. No hype words, no jargon. Language: @@LANGUAGE@@.
+TRUTH RULES: never invent statistics, percentages, prices, results, client names or testimonials. Talk about what automation CAN do. Sample chat lines / table rows are illustrations only. No links.
+
+STRUCTURE (always): hook -> 3 moments -> recap -> logo end card. Pick 3 DIFFERENT moment types from the 4 below, the best fit for today's audience:
+ "chat"  : a customer chat where a bot replies by itself, then a board (3 columns) where the order/ticket moves by itself. Good for orders, enquiries, support.
+ "stock" : a list of 3 items where one item runs low, then 3 automatic actions follow (chain). Good for stock, supplies, leads running cold, tasks piling up.
+ "book"  : a calendar where a customer books a slot, then 2 automatic actions follow (chain). Good for appointments, classes, visits, deliveries.
+ "flow"  : 4 connected steps that then run by themselves. Good for any process (lead -> reply -> record -> alert).
+Text rules: a *word* wrapped in asterisks is the ONE purple key word of a headline (use it at most once per headline, never on a whole line). Every text must be SHORT (limits below are hard limits, count the characters).
+
+JSON shape and hard limits (characters):
+{
+ "topic": "<=80, what this reel is about, for the log",
+ "hook": {"lines": ["<=10","<=10","<=10"], "sub": "<=22"},      // the pain in 3-5 words split over 3 lines + a short line under it. Example lines: ["Too much","manual","work"], sub "Every single day."
+ "moments": [ 3 objects, each with "type" and:
+   chat : {"headline":["<=18","<=18 with *key*"],"title":"<=12","subtitle":"<=18","toggle":"<=14","msg_in":"<=34","msg_bot":"<=44","msg_done":"<=24","board":"<=12","cols":["<=8","<=8","<=8"],"ticket":["<=14","<=12"]}
+   stock: {"headline":[..],"panel":"<=12","items":["<=12","<=12","<=12"],"alert":0|1|2,"ok":"<=9","low":"<=6","chain":["<=18","<=18","<=18"]}
+   book : {"headline":[..],"panel":"<=14","booked":"<=8","chain":["<=20","<=20"]}
+   flow : {"headline":[..],"nodes":["<=14","<=14","<=14","<=14"]}
+ ],
+ "recap": {"headline":["<=18","<=18 with *key*"], "chips":["<=16" x6]},   // six kinds of business (include today's audience first)
+ "cta": ["Act now","or stay behind","technology."],
+ "vo": [ exactly 6 spoken lines ],
+ "caption": "70-110 words for Instagram. First line = the hook. Then 3 short bullet lines. Then: @@CTA@@",
+ "hashtags": ["8-12 tags without #"],
+ "insight_note": "<=140, one sentence about the trend/competitor idea you used"
+}
+Example of a valid output (restaurant owners):
+@@EXAMPLE@@
+
+Voice-over lines (vo), spoken by a confident, energetic human voice. Use "..." for a beat and "!" for energy. Fit each into its scene:
+ 1 = hook (<=9 words) | 2 = moment 1 (<=14 words) | 3 = moment 2 (<=14 words) | 4 = moment 3 (<=14 words) | 5 = recap, "whatever your business... we build the system that works while you sleep" in your own words (<=14 words) | 6 = "This is @@NAME@@. Act now... or stay behind technology!" (<=10 words).
+Never repeat a recent topic. Never copy the example literally; write fresh texts for today's audience."""
+
+
+def make_showreel(cfg, trends, history, audience, image_post=None, **_):
+    import showreel
+    b = cfg["brand"]
+    brand_tag = re.sub(r"[^a-z0-9]", "", b["handle"].lower())
+    system = (SYSTEM_S.replace("@@NAME@@", b["name"]).replace("@@HANDLE@@", b["handle"]).replace("@@NICHE@@", cfg["niche"])
+              .replace("@@LANGUAGE@@", cfg.get("language", "English")).replace("@@CTA@@", b["cta"])
+              .replace("@@EXAMPLE@@", json.dumps(showreel.FALLBACK, ensure_ascii=False)))
+    recent = [h.get("reel_topic", "") for h in history[-14:] if h.get("reel_topic")]
+    avoid = f"Image post topic today (do NOT reuse): {image_post['topic']}\n" if image_post else ""
+    user = f"TARGET AUDIENCE today: {audience}\n{avoid}Recent reel topics (avoid): {recent}\nTrend and competitor notes:\n{trends}"
+    last = None
+    for _ in range(3):
+        try:
+            txt = re.sub(r"^```(?:json)?|```$", "", generate._call(system, user).strip(), flags=re.M).strip()
+            d = json.loads(txt)
+            r = showreel.normalize(d)
+            assert len(d.get("vo") or []) >= 6, "voice-over needs 6 lines"
+            r.update({"style": "showreel", "audience": audience, "insight_note": str(d.get("insight_note", ""))[:200],
+                      "topic": str(d.get("topic") or r["topic"])[:80]})
+            r["caption"] = str(d["caption"]).strip()[:1700] + "\n\n" + " ".join("#" + t for t in _tags(d["hashtags"], brand_tag))
+            return r
+        except Exception as e:
+            last = e
+    raise RuntimeError(f"Could not generate a valid showreel script: {last}")
